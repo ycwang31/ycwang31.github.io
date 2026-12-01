@@ -168,9 +168,9 @@
   date: 2026-08-03 00:02:00 +0800
   selected: true
   cover: /images/paper/mocra.png
-  pub: "arXiv preprint 2026"
-  rank: []
-  badge: "arXiv 2026"
+  pub: "AAAI Conference on Artificial Intelligence (AAAI), 2027"
+  rank: [CCF-A]
+  badge: "AAAI 2027"
   year: 2026
   abstract: >-
     A lightweight 4K all-in-one video restoration framework using band-matched compositional conditioning and sparsely routed rank-1 atoms.
@@ -236,7 +236,7 @@
   date: 2026-05-01 00:01:00 +0800
   selected: true
   cover: /images/paper/libranet.png
-  pub: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  pub: "Conference on Neural Information Processing Systems (NeurIPS), 2026"
   status: "Accepted"
   rank: [CCF-A]
   badge: "NeurIPS 2026"
