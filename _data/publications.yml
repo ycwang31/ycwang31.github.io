@@ -181,11 +181,11 @@
     - Runci Bai
     - Yucheng Xin
     - Chen Wu
-    - Chengchao Shen
     - Guangwei Gao
     - Siyuan Yao
     - Pengwen Dai
     - Zhuoran Zheng
+    - Chengchao Shen
   bibtex: |
     @article{wang2026mocra,
       title={MoCRA: Mixture of Compositional Rank-1 Atoms for 4K All-in-One Video Restoration},
