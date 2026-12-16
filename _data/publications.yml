@@ -55,7 +55,7 @@
   title: "Mixed-Policy Distillation: Bringing Teacher and Student onto Common Ground"
   date: 2026-09-25 00:04:00 +0800
   cover: /images/paper/mpd.png
-  selected: true
+  selected: false
   pub: "arXiv preprint 2026"
   rank: []
   badge: "arXiv 2026"
