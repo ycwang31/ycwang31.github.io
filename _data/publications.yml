@@ -267,7 +267,7 @@
 - id: geosam-lite
   title: "GeoSAM-Lite: A Lightweight Foundation Model for Onboard Remote Sensing Segmentation"
   date: 2026-01-01 00:01:00 +0800
-  selected: true
+  selected: false
   cover: /images/paper/geosamlite.png
   pub: "IEEE Geoscience and Remote Sensing Letters (GRSL)"
   status: "Under review"
@@ -297,7 +297,7 @@
 - id: hdamnet
   title: "HDAMNet: Hierarchical Dilated Adaptive Mamba Network for Accurate Cloud Detection in Satellite Imagery"
   date: 2025-01-01 00:01:00 +0800
-  selected: true
+  selected: false
   cover: /images/paper/hdamnet.webp
   pub: "Remote Sensing"
   status: "Accepted"
