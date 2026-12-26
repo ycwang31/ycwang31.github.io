@@ -23,8 +23,7 @@ openreview: "https://openreview.net/profile?id=%7EYongcong_Wang1"
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am an AI research enthusiast specializing in computer vision and world models.
-    Previously, I interned as a researcher at <strong>SenseTime Research</strong> and <strong>IDEA Research</strong> (CVR Group), building a solid foundation in visual perception and multimodal systems.
+    I am an AI research enthusiast specializing in computer vision and world models. Previously, I interned as a researcher at <strong>SenseTime Research</strong> and <strong>IDEA Research</strong> (CVR Group), building a solid foundation in visual perception and multimodal systems.
   </p>
   <p>
     Currently, I am a Research Intern in the <strong>Index Vision Team (Video Foundation Model Department)</strong> at <strong>Bilibili</strong>, working on <strong>next-generation video foundation models</strong>. My work focuses on scalable data engines, video generation, and automated evaluation.
